@@ -7,7 +7,11 @@ on:
     paths:
       - README.md
       - .github/workflows/dd.yml
+
+permissions:
+  contents: read
+
 jobs:
   description:
-    uses: jeffersonlab/container-workflows/.github/workflows/docker-description.yml@v1
+    uses: jeffersonlab/container-workflows/.github/workflows/docker-description.yaml@v2
     secrets: inherit
